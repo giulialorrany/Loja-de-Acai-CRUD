@@ -1,0 +1,20 @@
+AFAZER:
+1-Implementar as funções changeAvatar , resetForm , e deactivateAccount .
+
+
+
+
+
+
+rodar: cd backend
+python main.py
+python -m http.server 8000
+
+rodar no front:
+cd frontend
+python -m http.server 3000   -para iniciar o servidor local
+
+
+A API estará em http://localhost:8000.
+
+

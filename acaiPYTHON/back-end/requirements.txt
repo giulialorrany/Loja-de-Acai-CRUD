@@ -1,0 +1,9 @@
+# Dependências necessárias para o backend
+fastapi==0.115.0              # Framework para criar a API
+uvicorn==0.32.0               # Servidor ASGI para rodar o FastAPI
+pydantic==2.9.2               # Validação de dados e modelos
+python-jose[cryptography]==3.3.0  # Suporte para JWT
+passlib[bcrypt]==1.7.4        # Hash de senhas
+sqlalchemy==2.0.36            # ORM para interagir com MySQL
+mysql-connector-python==9.1.0 # Conector para MySQL
+

@@ -1,0 +1,33 @@
+/* Define a cor de fundo da página */
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+/* Estiliza o cabeçalho com gradiente roxo inspirado em açaí */
+header {
+    background: linear-gradient(90deg, #4b0082, #8a2be2);
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Define a fonte para títulos */
+h1, h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Estiliza o botão primário com a cor roxa */
+.btn-primary {
+    background-color: #8a2be2;
+    border: none;
+}
+
+/* Efeito hover para o botão primário */
+.btn-primary:hover {
+    background-color: #6a1bb2;
+}
+
+/* Estiliza as linhas ímpares da tabela com fundo roxo claro */
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #e6e6fa;
+}
